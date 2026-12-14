@@ -80,37 +80,38 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/DJ-WHITE-dev/telegram-miniapp-auth"><img src="assets/cover-telegram-miniapp-auth.svg" width="100%" alt="Mini App Auth"></a>
+      <b><a href="https://github.com/DJ-WHITE-dev/telegram-miniapp-auth">telegram-miniapp-auth</a></b><br>
+      Everything in initData is a string the client controls until the signature is checked. Verification, replay protection and a session token, with every failure answered the same way.
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/DJ-WHITE-dev/scarlett-booking-site"><img src="assets/cover-scarlett-booking-site.svg" width="100%" alt="Scarlett booking site"></a>
       <b><a href="https://github.com/DJ-WHITE-dev/scarlett-booking-site">scarlett-booking-site</a></b><br>
       Eight simultaneous requests for one slot, exactly one wins. Booking, admin panel and Telegram notifications without a framework or a database server.
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/DJ-WHITE-dev/consent-check-app"><img src="assets/cover-consent-check-app.svg" width="100%" alt="Consent Check"></a>
       <b><a href="https://github.com/DJ-WHITE-dev/consent-check-app">consent-check-app</a></b><br>
       A complete paid-product loop in one Flask file: input validation, job queue, Stripe payment, and content that unlocks only after a verified webhook.
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/DJ-WHITE-dev/telegram-channel-scraper"><img src="assets/cover-telegram-channel-scraper.svg" width="100%" alt="Telegram Channel Scraper"></a>
       <b><a href="https://github.com/DJ-WHITE-dev/telegram-channel-scraper">telegram-channel-scraper</a></b><br>
       No account, no phone number, no API keys. Scrape, search, or run on a schedule and receive only what was posted since the last run.
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/DJ-WHITE-dev/local-business-sites"><img src="assets/cover-local-business-sites.svg" width="100%" alt="Local business sites"></a>
       <b><a href="https://github.com/DJ-WHITE-dev/local-business-sites">local-business-sites</a></b><br>
       Each site is built around one action: book a room, book a service slot, reserve a table. Multilingual, fast on a phone, zero dependencies.
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/DJ-WHITE-dev/cookie-consent-audit"><img src="assets/cover-cookie-consent-audit.svg" width="100%" alt="Cookie Consent Audit"></a>
       <b><a href="https://github.com/DJ-WHITE-dev/cookie-consent-audit">cookie-consent-audit</a></b><br>
       A banner on the page does not mean the tags obey it. Records what fires before consent, after Reject and after Accept.
-    </td>
-    <td width="50%" valign="top">
-      <h4>More on request</h4>
-      The products below are closed source. I am happy to walk you through the architecture and show selected code in a private repository when we discuss your project.
     </td>
   </tr>
 </table>
@@ -137,7 +138,7 @@
   </tr>
 </table>
 
-<sub>Product source code is private.</sub>
+<sub>Product source code is private. I am happy to walk you through the architecture and show selected code when we discuss your project.</sub>
 
 ## Shipped for clients
 
