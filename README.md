@@ -1,34 +1,158 @@
-## Nikolay · full-stack developer & business automation
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Nikolay Babikov — full-stack developer and business automation specialist. Estonia, EU.">
+</p>
 
-I build and maintain custom web apps, integrations, bots and data pipelines for small and mid-sized businesses. One developer for the whole project, everything agreed in writing. Based in Estonia (EU), working in English, Russian and Estonian.
+<p align="center">
+  <a href="https://nikolay-web-narva.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-nikolay--web--narva.netlify.app-2dd4bf?style=for-the-badge&labelColor=0f172a" alt="Portfolio"></a>
+  <a href="https://t.me/Emily_music_bot"><img src="https://img.shields.io/badge/Live_product-@Emily__music__bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0f172a" alt="Live product in Telegram"></a>
+  <a href="https://nikolay-web-narva.netlify.app/work/price-stock-monitor/"><img src="https://img.shields.io/badge/Live_demo-Price_%26_Stock_Monitor-818cf8?style=for-the-badge&labelColor=0f172a" alt="Live demo"></a>
+</p>
 
-**What I take on**
+<p align="center">
+  I design, build and maintain custom web apps, integrations, bots and data pipelines<br>
+  for small and mid-sized businesses. <b>One developer for the whole project, everything agreed in writing.</b>
+</p>
 
-- Price and stock monitoring, data extraction, scheduled reports
-- Telegram bots and Mini Apps with payments
-- Web applications: client portals, dashboards, admin panels
-- API and payment integrations: Stripe, PayPal, webhooks, subscriptions
-- E-commerce automation: catalogue imports, supplier feeds, order workflows
+<br>
 
-**Shipped**
+## What I build
 
-- **Emily Music**: a Telegram bot and Mini App where people generate songs and clips with AI and pay with Telegram Stars. Next.js, NestJS, PostgreSQL, Redis queues. Live: [@Emily_music_bot](https://t.me/Emily_music_bot)
-- **ПРО ДИЗАЙН**: an iOS app with its backend for a renovation and interior design company, published on the App Store
-- **Price & Stock Monitor**: a daily competitor monitor with catalogue matching, price history, alerts and Excel export. [Case study and live demo](https://nikolay-web-narva.netlify.app/work/price-stock-monitor/)
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🤖 Telegram bots &amp; Mini Apps</h4>
+      Orders, bookings, subscriptions and payments in Telegram Stars, connected to your own backend.
+    </td>
+    <td width="33%" valign="top">
+      <h4>📊 Monitoring &amp; data extraction</h4>
+      Competitor prices and stock, scheduled reports, clean datasets in Excel, Sheets or your database.
+    </td>
+    <td width="33%" valign="top">
+      <h4>🧩 Web applications</h4>
+      Client portals, dashboards and admin panels with a solid database and an API ready for the next feature.
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>💳 Payments &amp; integrations</h4>
+      Stripe, PayPal, webhooks and subscriptions; REST integrations between the systems you already use.
+    </td>
+    <td width="33%" valign="top">
+      <h4>🛒 E-commerce automation</h4>
+      Catalogue imports, supplier feeds and order workflows with validation rules you control.
+    </td>
+    <td width="33%" valign="top">
+      <h4>⚙️ Business process automation</h4>
+      Scripts that move data and trigger actions, with logs and alerts when something needs a human.
+    </td>
+  </tr>
+</table>
 
-**On this profile**
+## Stack
 
-- [`queenly`](https://github.com/DJ-WHITE-dev/queenly): Telegram Mini App with swipe matching and monthly contests; Telegram Stars in, USDT on TON out. TypeScript monorepo: Express, Prisma, Socket.IO, React
-- [`interactive-stories-tma`](https://github.com/DJ-WHITE-dev/interactive-stories-tma): branching stories in a Telegram Mini App with a server-side paywall and Stars payments. FastAPI, React
-- [`wintrade`](https://github.com/DJ-WHITE-dev/wintrade): trading-simulator Mini App. Fastify, Prisma, PostgreSQL, grammY, React, pnpm + Turborepo
-- [`scarlett-booking-site`](https://github.com/DJ-WHITE-dev/scarlett-booking-site): studio website with online booking and an admin panel on Netlify Functions, with API tests
-- [`local-business-sites`](https://github.com/DJ-WHITE-dev/local-business-sites): three demo booking websites for a guest house, a car service and a café
-- [`consent-check-app`](https://github.com/DJ-WHITE-dev/consent-check-app): a small paid web service on Flask with a Stripe webhook, signature verification and tests
-- [`telegram-channel-scraper`](https://github.com/DJ-WHITE-dev/telegram-channel-scraper): posts from public Telegram channels as JSON, with a monitor mode that returns only new posts
-- [`cookie-consent-audit`](https://github.com/DJ-WHITE-dev/cookie-consent-audit): checks in a real browser whether a site's trackers wait for consent
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS">
+  <img src="https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white" alt="Fastify">
+  <img src="https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=white" alt="Express">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask">
+</p>
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma">
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Bot API">
+  <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe">
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logoColor=white" alt="Playwright">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Netlify">
+  <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx">
+</p>
 
-**How I work**
+## Featured work
 
-Written brief, fixed scope and acceptance criteria before any code. A running version early. Source code, credentials and documentation handed over at the end. Video calls are optional.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/DJ-WHITE-dev/queenly"><img src="assets/cover-queenly.svg" width="100%" alt="Queenly"></a>
+      <b><a href="https://github.com/DJ-WHITE-dev/queenly">queenly</a></b><br>
+      A Mini App that takes real money: knowing who the user is, confirming a payment before delivering anything, and assuming someone will try to game the vote count.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/DJ-WHITE-dev/interactive-stories-tma"><img src="assets/cover-interactive-stories-tma.svg" width="100%" alt="Interactive Stories"></a>
+      <b><a href="https://github.com/DJ-WHITE-dev/interactive-stories-tma">interactive-stories-tma</a></b><br>
+      The client never receives the whole story graph. Conditions, flags and the paywall live only on the server; access is granted by the payment webhook.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/DJ-WHITE-dev/scarlett-booking-site"><img src="assets/cover-scarlett-booking-site.svg" width="100%" alt="Scarlett booking site"></a>
+      <b><a href="https://github.com/DJ-WHITE-dev/scarlett-booking-site">scarlett-booking-site</a></b><br>
+      Eight simultaneous requests for one slot, exactly one wins. Booking, admin panel and Telegram notifications without a framework or a database server.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/DJ-WHITE-dev/local-business-sites"><img src="assets/cover-local-business-sites.svg" width="100%" alt="Local business sites"></a>
+      <b><a href="https://github.com/DJ-WHITE-dev/local-business-sites">local-business-sites</a></b><br>
+      Each site is built around one action: book a room, book a service slot, reserve a table. Multilingual, fast on a phone, zero dependencies.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/DJ-WHITE-dev/consent-check-app"><img src="assets/cover-consent-check-app.svg" width="100%" alt="Consent Check"></a>
+      <b><a href="https://github.com/DJ-WHITE-dev/consent-check-app">consent-check-app</a></b><br>
+      A complete paid-product loop in one Flask file: input validation, job queue, Stripe payment, and content that unlocks only after a verified webhook.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/DJ-WHITE-dev/telegram-channel-scraper"><img src="assets/cover-telegram-channel-scraper.svg" width="100%" alt="Telegram Channel Scraper"></a>
+      <b><a href="https://github.com/DJ-WHITE-dev/telegram-channel-scraper">telegram-channel-scraper</a></b><br>
+      No account, no phone number, no API keys. Scrape, search, or run on a schedule and receive only what was posted since the last run.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/DJ-WHITE-dev/wintrade"><img src="assets/cover-wintrade.svg" width="100%" alt="WinTrade"></a>
+      <b><a href="https://github.com/DJ-WHITE-dev/wintrade">wintrade</a></b><br>
+      A pnpm + Turborepo monorepo: Fastify API, React Mini App, shared types, deployment with PM2 and Nginx.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/DJ-WHITE-dev/cookie-consent-audit"><img src="assets/cover-cookie-consent-audit.svg" width="100%" alt="Cookie Consent Audit"></a>
+      <b><a href="https://github.com/DJ-WHITE-dev/cookie-consent-audit">cookie-consent-audit</a></b><br>
+      A banner on the page does not mean the tags obey it. Records what fires before consent, after Reject and after Accept.
+    </td>
+  </tr>
+</table>
 
-Portfolio and contact: [nikolay-web-narva.netlify.app](https://nikolay-web-narva.netlify.app/)
+## Shipped for clients
+
+| Project | What it is | Built with |
+|---|---|---|
+| **Emily Music** · [live](https://t.me/Emily_music_bot) | Telegram bot and Mini App where people generate songs and clips with AI and pay with Telegram Stars | Next.js, NestJS, PostgreSQL, Redis queues |
+| **ПРО ДИЗАЙН** | iOS app with its backend for a renovation and interior design company, published on the App Store | iOS, backend and API, chat |
+| **Online store** | A catalogue of about 20,000 products built from scratch | Node.js, PostgreSQL, React |
+
+Client code stays private. Case studies are on the [portfolio](https://nikolay-web-narva.netlify.app/).
+
+## How I work
+
+<table>
+  <tr>
+    <td width="25%" valign="top"><h4>01 · Written first</h4>Briefs, scope, questions and progress updates in writing. Video calls are optional, never required.</td>
+    <td width="25%" valign="top"><h4>02 · Fixed scope</h4>Deliverables, milestones and acceptance criteria agreed before any code is written.</td>
+    <td width="25%" valign="top"><h4>03 · Working software early</h4>You review progress on a real running version, not on slides.</td>
+    <td width="25%" valign="top"><h4>04 · You own the result</h4>Source code, credentials and documentation are handed over at the end.</td>
+  </tr>
+</table>
+
+<br>
+
+<p align="center">
+  <a href="https://nikolay-web-narva.netlify.app/"><img src="https://img.shields.io/badge/Discuss_your_project-%E2%86%92-2dd4bf?style=for-the-badge&labelColor=0f172a" alt="Discuss your project"></a>
+</p>
+
+<p align="center"><sub>Based in Narva, Estonia (EU) · EET, UTC+2 · English · Русский · Eesti</sub></p>
