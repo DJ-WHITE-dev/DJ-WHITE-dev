@@ -85,6 +85,18 @@
       Everything in initData is a string the client controls until the signature is checked. Verification, replay protection and a session token, with every failure answered the same way.
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/DJ-WHITE-dev/telegram-stars-paywall"><img src="assets/cover-telegram-stars-paywall.svg" width="100%" alt="Stars Paywall"></a>
+      <b><a href="https://github.com/DJ-WHITE-dev/telegram-stars-paywall">telegram-stars-paywall</a></b><br>
+      Access is granted once, only after Telegram confirms the payment, and never twice for the same charge. Refunds ask Telegram first.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/DJ-WHITE-dev/realtime-chat-rooms"><img src="assets/cover-realtime-chat-rooms.svg" width="100%" alt="Realtime Chat Rooms"></a>
+      <b><a href="https://github.com/DJ-WHITE-dev/realtime-chat-rooms">realtime-chat-rooms</a></b><br>
+      A client that reconnects says what it saw last and receives exactly what it missed. Retried sends are stored once.
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/DJ-WHITE-dev/scarlett-booking-site"><img src="assets/cover-scarlett-booking-site.svg" width="100%" alt="Scarlett booking site"></a>
       <b><a href="https://github.com/DJ-WHITE-dev/scarlett-booking-site">scarlett-booking-site</a></b><br>
       Eight simultaneous requests for one slot, exactly one wins. Booking, admin panel and Telegram notifications without a framework or a database server.
