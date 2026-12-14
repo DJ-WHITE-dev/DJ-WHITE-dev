@@ -75,26 +75,26 @@
   <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx">
 </p>
 
-## Featured work
+## Open source on this profile
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/DJ-WHITE-dev/queenly"><img src="assets/cover-queenly.svg" width="100%" alt="Queenly"></a>
-      <b><a href="https://github.com/DJ-WHITE-dev/queenly">queenly</a></b><br>
-      A Mini App that takes real money: knowing who the user is, confirming a payment before delivering anything, and assuming someone will try to game the vote count.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/DJ-WHITE-dev/interactive-stories-tma"><img src="assets/cover-interactive-stories-tma.svg" width="100%" alt="Interactive Stories"></a>
-      <b><a href="https://github.com/DJ-WHITE-dev/interactive-stories-tma">interactive-stories-tma</a></b><br>
-      The client never receives the whole story graph. Conditions, flags and the paywall live only on the server; access is granted by the payment webhook.
-    </td>
-  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/DJ-WHITE-dev/scarlett-booking-site"><img src="assets/cover-scarlett-booking-site.svg" width="100%" alt="Scarlett booking site"></a>
       <b><a href="https://github.com/DJ-WHITE-dev/scarlett-booking-site">scarlett-booking-site</a></b><br>
       Eight simultaneous requests for one slot, exactly one wins. Booking, admin panel and Telegram notifications without a framework or a database server.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/DJ-WHITE-dev/consent-check-app"><img src="assets/cover-consent-check-app.svg" width="100%" alt="Consent Check"></a>
+      <b><a href="https://github.com/DJ-WHITE-dev/consent-check-app">consent-check-app</a></b><br>
+      A complete paid-product loop in one Flask file: input validation, job queue, Stripe payment, and content that unlocks only after a verified webhook.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/DJ-WHITE-dev/telegram-channel-scraper"><img src="assets/cover-telegram-channel-scraper.svg" width="100%" alt="Telegram Channel Scraper"></a>
+      <b><a href="https://github.com/DJ-WHITE-dev/telegram-channel-scraper">telegram-channel-scraper</a></b><br>
+      No account, no phone number, no API keys. Scrape, search, or run on a schedule and receive only what was posted since the last run.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/DJ-WHITE-dev/local-business-sites"><img src="assets/cover-local-business-sites.svg" width="100%" alt="Local business sites"></a>
@@ -104,29 +104,40 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/DJ-WHITE-dev/consent-check-app"><img src="assets/cover-consent-check-app.svg" width="100%" alt="Consent Check"></a>
-      <b><a href="https://github.com/DJ-WHITE-dev/consent-check-app">consent-check-app</a></b><br>
-      A complete paid-product loop in one Flask file: input validation, job queue, Stripe payment, and content that unlocks only after a verified webhook.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/DJ-WHITE-dev/telegram-channel-scraper"><img src="assets/cover-telegram-channel-scraper.svg" width="100%" alt="Telegram Channel Scraper"></a>
-      <b><a href="https://github.com/DJ-WHITE-dev/telegram-channel-scraper">telegram-channel-scraper</a></b><br>
-      No account, no phone number, no API keys. Scrape, search, or run on a schedule and receive only what was posted since the last run.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/DJ-WHITE-dev/wintrade"><img src="assets/cover-wintrade.svg" width="100%" alt="WinTrade"></a>
-      <b><a href="https://github.com/DJ-WHITE-dev/wintrade">wintrade</a></b><br>
-      A pnpm + Turborepo monorepo: Fastify API, React Mini App, shared types, deployment with PM2 and Nginx.
-    </td>
-    <td width="50%" valign="top">
       <a href="https://github.com/DJ-WHITE-dev/cookie-consent-audit"><img src="assets/cover-cookie-consent-audit.svg" width="100%" alt="Cookie Consent Audit"></a>
       <b><a href="https://github.com/DJ-WHITE-dev/cookie-consent-audit">cookie-consent-audit</a></b><br>
       A banner on the page does not mean the tags obey it. Records what fires before consent, after Reject and after Accept.
     </td>
+    <td width="50%" valign="top">
+      <h4>More on request</h4>
+      The products below are closed source. I am happy to walk you through the architecture and show selected code in a private repository when we discuss your project.
+    </td>
   </tr>
 </table>
+
+## Products
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <img src="assets/cover-queenly.svg" width="100%" alt="Queenly">
+      <b>Queenly</b><br>
+      Telegram Mini App with swipe matching and monthly contests. Telegram Stars in, USDT on TON out.
+    </td>
+    <td width="33%" valign="top">
+      <img src="assets/cover-interactive-stories-tma.svg" width="100%" alt="Interactive Stories">
+      <b>Interactive Stories</b><br>
+      Branching stories in Telegram with a server-side paywall and Stars payments.
+    </td>
+    <td width="33%" valign="top">
+      <img src="assets/cover-wintrade.svg" width="100%" alt="WinTrade">
+      <b>WinTrade</b><br>
+      Trading-simulator Mini App: Fastify API, React client, pnpm + Turborepo monorepo.
+    </td>
+  </tr>
+</table>
+
+<sub>Product source code is private.</sub>
 
 ## Shipped for clients
 
