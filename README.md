@@ -132,17 +132,12 @@
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <img src="assets/cover-queenly.svg" width="100%" alt="Queenly">
       <b>Queenly</b><br>
       Telegram Mini App with swipe matching and monthly contests. Telegram Stars in, USDT on TON out.
     </td>
-    <td width="33%" valign="top">
-      <img src="assets/cover-interactive-stories-tma.svg" width="100%" alt="Interactive Stories">
-      <b>Interactive Stories</b><br>
-      Branching stories in Telegram with a server-side paywall and Stars payments.
-    </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <img src="assets/cover-wintrade.svg" width="100%" alt="WinTrade">
       <b>WinTrade</b><br>
       Trading-simulator Mini App: Fastify API, React client, pnpm + Turborepo monorepo.
