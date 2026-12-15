@@ -133,13 +133,13 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/cover-queenly.svg" width="100%" alt="Queenly">
-      <b>Queenly</b><br>
+      <a href="https://t.me/Queenly_bot"><img src="assets/cover-queenly.svg" width="100%" alt="Queenly"></a>
+      <b>Queenly</b> · <a href="https://t.me/Queenly_bot">live in Telegram</a><br>
       Telegram Mini App with swipe matching and monthly contests. Telegram Stars in, USDT on TON out.
     </td>
     <td width="50%" valign="top">
-      <img src="assets/cover-wintrade.svg" width="100%" alt="WinTrade">
-      <b>WinTrade</b><br>
+      <a href="https://t.me/Thewintradebot"><img src="assets/cover-wintrade.svg" width="100%" alt="WinTrade"></a>
+      <b>WinTrade</b> · <a href="https://t.me/Thewintradebot">live in Telegram</a><br>
       Trading-simulator Mini App: Fastify API, React client, pnpm + Turborepo monorepo.
     </td>
   </tr>
